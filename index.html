@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#10151d" />
+    <title>后备箱空间挑战</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game-canvas" aria-label="手机后备箱装载游戏"></canvas>
+
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">TRUNK SPACE CHALLENGE</p>
+          <h1>后备箱空间挑战</h1>
+        </div>
+        <div class="progress-card" aria-live="polite">
+          <span>装载进度</span>
+          <strong id="progress-text">0 / 16</strong>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+      </header>
+
+      <section class="zone-label trunk-label" aria-hidden="true">
+        <span class="zone-number">01</span>
+        <div>
+          <strong>车辆后备箱</strong>
+          <small>将行李拖到上半屏即可放置</small>
+        </div>
+      </section>
+
+      <div class="screen-divider" aria-hidden="true">
+        <span>向上装载 · 向下取回</span>
+      </div>
+
+      <section class="zone-label luggage-label" aria-hidden="true">
+        <span class="zone-number">02</span>
+        <div>
+          <strong>待装载行李</strong>
+          <small>位置和方向均为固定状态</small>
+        </div>
+      </section>
+
+      <div id="message" class="message" role="status" aria-live="polite">从下半屏拖动一件行李到上半屏</div>
+
+      <button id="reset" class="reset-button" type="button"><span>⟳</span>重新开始</button>
+
+      <div id="complete-panel" class="complete-panel" hidden>
+        <div class="complete-card">
+          <p class="eyebrow">CHALLENGE COMPLETE</p>
+          <h2>全部装载完成</h2>
+          <p>所有行李都已完整放入固定位置。</p>
+          <button id="play-again" type="button">继续查看</button>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

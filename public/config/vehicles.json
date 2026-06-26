@@ -1,0 +1,235 @@
+{
+  "activeVehicleId": "photo-trunk-demo",
+  "vehicles": [
+    {
+      "id": "photo-trunk-demo",
+      "name": "红旗 HS6 PHEV 后备箱",
+      "description": "从展示区拖动行李，放入 3D 后备箱体积并尝试堆叠装满空间。",
+      "renderMode": "photo",
+      "debug": {
+        "showPlacementArea": true,
+        "showTrunkVolume": true,
+        "showPlacementVertices": false,
+        "showCollisionBodies": false,
+        "showItemVolumes": true,
+        "showSupportOverlap": true
+      },
+      "physics": {
+        "autoPush": false,
+        "maxPush": 76,
+        "pushStep": 10,
+        "maxRoll": 58,
+        "rollStep": 8,
+        "gravityStep": 6,
+        "maxFall": 420,
+        "contactTolerance": 8,
+        "animateGravity": true,
+        "wobbleOnWeakSupport": false,
+        "supportAreaRatio": 0.5,
+        "stackSnapRatio": 0.18,
+        "maxStackLevel": 2,
+        "zLiftScale": 0.78,
+        "itemDepthProjection": 0.72
+      },
+      "trunkVolume3d": {
+        "desktop": {
+          "footprint": [
+            [
+              0.22,
+              0.51
+            ],
+            [
+              0.81,
+              0.51
+            ],
+            [
+              0.83,
+              0.86
+            ],
+            [
+              0.2,
+              0.86
+            ]
+          ],
+          "height": 0.62,
+          "heightBackLeft": 0.72,
+          "heightBackRight": 0.72,
+          "heightFrontRight": 0.46,
+          "heightFrontLeft": 0.46
+        },
+        "phoneLandscape": {
+          "footprint": [
+            [
+              0.22,
+              0.51
+            ],
+            [
+              0.81,
+              0.51
+            ],
+            [
+              0.83,
+              0.86
+            ],
+            [
+              0.2,
+              0.86
+            ]
+          ],
+          "height": 0.62,
+          "heightBackLeft": 0.72,
+          "heightBackRight": 0.72,
+          "heightFrontRight": 0.46,
+          "heightFrontLeft": 0.46
+        },
+        "portrait": {
+          "footprint": [
+            [
+              0.19,
+              0.58
+            ],
+            [
+              0.85,
+              0.58
+            ],
+            [
+              0.94,
+              0.84
+            ],
+            [
+              0.01,
+              0.79
+            ]
+          ],
+          "height": 0.56,
+          "heightBackLeft": 0.64,
+          "heightBackRight": 0.64,
+          "heightFrontRight": 0.42,
+          "heightFrontLeft": 0.42
+        }
+      },
+      "items": [
+        {
+          "id": "suitcase-large",
+          "label": "28 英寸行李箱",
+          "type": "suitcase-large",
+          "shape": "suitcase",
+          "size3d": [
+            0.16,
+            0.1,
+            0.25
+          ],
+          "depth": 0.18,
+          "weight": 3,
+          "strength": 2,
+          "color": "#4d86d9"
+        },
+        {
+          "id": "suitcase-medium",
+          "label": "24 英寸行李箱",
+          "type": "suitcase-medium",
+          "shape": "suitcase",
+          "size3d": [
+            0.14,
+            0.09,
+            0.22
+          ],
+          "depth": 0.18,
+          "weight": 2,
+          "strength": 2,
+          "color": "#e2a84b"
+        },
+        {
+          "id": "camp-box",
+          "label": "露营收纳箱",
+          "type": "camp-box",
+          "shape": "box",
+          "size3d": [
+            0.18,
+            0.14,
+            0.15
+          ],
+          "depth": 0.16,
+          "weight": 2,
+          "strength": 3,
+          "color": "#6e9b71"
+        },
+        {
+          "id": "backpack",
+          "label": "双肩包",
+          "type": "backpack",
+          "shape": "box",
+          "size3d": [
+            0.11,
+            0.08,
+            0.13
+          ],
+          "depth": 0.18,
+          "weight": 1,
+          "strength": 1,
+          "color": "#d87d4a"
+        },
+        {
+          "id": "folding-chair",
+          "label": "折叠椅",
+          "type": "folding-chair",
+          "shape": "box",
+          "size3d": [
+            0.22,
+            0.07,
+            0.07
+          ],
+          "depth": 0.12,
+          "weight": 1,
+          "strength": 2,
+          "color": "#c96161"
+        },
+        {
+          "id": "tent",
+          "label": "帐篷包",
+          "type": "tent",
+          "shape": "cylinder",
+          "size3d": [
+            0.18,
+            0.06,
+            0.06
+          ],
+          "depth": 0.12,
+          "weight": 1,
+          "strength": 1,
+          "color": "#8a6ec8"
+        },
+        {
+          "id": "shoe-box",
+          "label": "鞋盒",
+          "type": "shoe-box",
+          "shape": "box",
+          "size3d": [
+            0.12,
+            0.07,
+            0.07
+          ],
+          "depth": 0.15,
+          "weight": 1,
+          "strength": 2,
+          "color": "#d7c26c"
+        },
+        {
+          "id": "soft-bag",
+          "label": "软包",
+          "type": "soft-bag",
+          "shape": "soft",
+          "size3d": [
+            0.14,
+            0.08,
+            0.08
+          ],
+          "depth": 0.16,
+          "weight": 1,
+          "strength": 1,
+          "color": "#4aa6a6"
+        }
+      ]
+    }
+  ]
+}
